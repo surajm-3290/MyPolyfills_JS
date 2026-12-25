@@ -1,0 +1,28 @@
+{
+  "name": "mypolyfills-js",
+  "version": "1.0.0",
+  "description": "Lightweight, from-scratch JavaScript polyfills for built-in methods — built for practical use and learning JS internals.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/surajm-3290/MyPolyfills_JS.git"
+  },
+  "keywords": [
+    "javascript",
+    "polyfills",
+    "array",
+    "vanilla-js",
+    "ecmascript",
+    "js-internals"
+  ],
+  "author": "Suraj Maurya",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/surajm-3290/MyPolyfills_JS/issues"
+  },
+  "homepage": "https://github.com/surajm-3290/MyPolyfills_JS#readme"
+}
