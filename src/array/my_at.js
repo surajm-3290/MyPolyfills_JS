@@ -1,7 +1,6 @@
-Array.prototype.myat = function(ind){
-    if(ind >= this.length ){
-        return RangeError;
-    }
+Array.prototype.myAt = function(ind){
+    if (ind < 0) ind = this.length + ind;
+    if (ind < 0 || ind >= this.length) return undefined;
     let temp = 0;
     for(const ele of this){
         if(temp == ind){
@@ -10,6 +9,3 @@ Array.prototype.myat = function(ind){
         temp++;
     }
 }
-
-const arr = [1,2,3,4,5,6,7];
-console.log(arr.myat(7));
